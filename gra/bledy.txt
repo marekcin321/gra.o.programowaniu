@@ -1,0 +1,2 @@
+IndexError: list index out of range
+ValueError: list.remove(x): x not in list
