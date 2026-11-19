@@ -159,4 +159,4 @@ for i in range(len(plecak)):
     print(f"{plecak[i]} - {ceny[i]}")
 wszystko = sum(ceny)
 print(f"Łączna wartość plecaka to: {wszystko}")
-# Test Gita
+# Test Gita 50000
