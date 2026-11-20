@@ -203,3 +203,10 @@ for tod in todo:
     status.append(pyt)
 for i in range(len(todo)):
     print(f"{todo[i]} - {status[i]}")
+print(*range(6))
+print(*range(3,7))
+print(*range(3,89,7))
+for i in range(1,21):
+    if i % 2 == 0:
+        print(i)
+        i += 1   
