@@ -182,3 +182,5 @@ print(f"Koszty - {koszty}")
 print(f"Największy koszt to: {max(koszty)}")
 print(f"Najmniejszy koszt to: {min(koszty)}")
 print(f"Koszty Razem to: {sum(koszty)}")
+for i in kolory:
+    print(i)
