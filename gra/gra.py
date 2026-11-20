@@ -167,7 +167,13 @@ print(f"Łuk - {rzeczy[4-1]}")
 print(f"Granat - {rzeczy[5-1]}")
 ii = int(input("Wybierz przdmiot od 1 do 5: "))
 iii = int(input("Ile masz złota: "))
-if rzeczy[ii] >= iii:
+if rzeczy[ii-1] <= iii:
     print("Stać cię!")
 else:
     print("Nie Stać cię!")
+kolory = ["Czerwony","Zielony","Niebieski","Żółty"]
+a=1
+for i in kolory: 
+    print(f"{i} - {a}")
+    a += 1
+print(len(kolory))
