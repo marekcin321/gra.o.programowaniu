@@ -190,3 +190,9 @@ b=0
 for i in koszty:
     b += i
 print(b)
+c=0
+d=1
+for i in koszty:
+    c += i
+    print(f"Po {d} kosztach: {c}")
+    d += 1
