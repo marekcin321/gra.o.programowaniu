@@ -196,3 +196,10 @@ for i in koszty:
     c += i
     print(f"Po {d} kosztach: {c}")
     d += 1
+todo = ["Zjeść Śniadanie","Pójść do szkoly","Wrócić ze szkoły"]
+status = []
+for tod in todo:
+    pyt = input(f"Czy {tod} zostało wykonane: ")
+    status.append(pyt)
+for i in range(len(todo)):
+    print(f"{todo[i]} - {status[i]}")
