@@ -177,3 +177,8 @@ for i in kolory:
     print(f"{i} - {a}")
     a += 1
 print(len(kolory))
+koszty = [50, 120, 30, 200]
+print(f"Koszty - {koszty}")
+print(f"Największy koszt to: {max(koszty)}")
+print(f"Najmniejszy koszt to: {min(koszty)}")
+print(f"Koszty Razem to: {sum(koszty)}")
