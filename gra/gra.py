@@ -186,3 +186,7 @@ for i in kolory:
     print(i)
 for i in koszty:
     print(f"Koszt: {i}")
+b=0
+for i in koszty:
+    b += i
+print(b)
