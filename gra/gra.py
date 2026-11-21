@@ -109,8 +109,8 @@
 # # MISJA 2: Prędkość bohatera
 # dystans = float(input('Dystans jaki przebiegl bohater? '))
 # czas = float(input('Ile godzin biegl? '))
-# predkosc = dystans/czas
-# print(f'Bohater biegł z prędkością {predkosc} km/h')
+# szybkosc = dystans/czas
+# print(f'Bohater biegł z prędkością {szybkosc} km/h')
 
 # # MISJA 3: Przeliczanie jednostek
 
@@ -216,3 +216,6 @@ for i in oceny:
     i /= len(oceny)
     e += i
 print(f"Średnia ocen to: {e}")
+szybkosc = int(input("Podaj prędkość: "))
+if szybkosc > 100:
+    print("Jedziesz Za szybko!")
