@@ -218,4 +218,12 @@ for i in oceny:
 print(f"Średnia ocen to: {e}")
 szybkosc = int(input("Podaj prędkość: "))
 if szybkosc > 100:
-    print("Jedziesz Za szybko!")
+    print("Jedziesz Za Szybko!")
+elif szybkosc < 30:
+    print("Jedziesz Za Wolno!")
+ustaw = input("Podaj hasło które chesz ustawić: ")
+haslo = input("Podaj hasło: ")
+if haslo == ustaw:
+    print("Witaj w grze!")
+else:
+    print("Złe hasło!")
