@@ -227,3 +227,12 @@ if haslo == ustaw:
     print("Witaj w grze!")
 else:
     print("Złe hasło!")
+temperatura = int(input("Podaj Temperature: "))
+if temperatura < 0:
+    print("Mróz!")
+elif temperatura >= 0 and temperatura <= 15:
+    print("chłodno!")
+elif temperatura >= 16 and temperatura <= 25:
+    print("Przejemnie!")
+elif temperatura > 25:
+    print("Gorąco!")
