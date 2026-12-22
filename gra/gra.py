@@ -247,3 +247,16 @@ try:
         print("Dziecko")
 except:
     print("Podana wartosc to nie liczba!")
+pun = int(input("Ile masz punktów: "))
+try:
+    pun=int(pun)
+    if pun >= 90:
+        print("Ocena: 5")
+    elif pun >= 75 and pun < 90:
+        print("Ocena: 4")
+    elif pun >= 50 and pun < 75:
+        print("Ocena: 4")
+    else:
+        print("Ocena: 2")
+except:
+    print("Podana wartosc to nie liczba!")
