@@ -236,3 +236,14 @@ elif temperatura >= 16 and temperatura <= 25:
     print("Przejemnie!")
 elif temperatura > 25:
     print("Gorąco!")
+aaa = int(input("Ile masz lat: "))
+try:
+    aaa=int(aaa)
+    if aaa >= 18:
+        print("Dorosły")
+    elif aaa >= 13 and aaa < 18:
+        print("Nastolatek")
+    else:
+        print("Dziecko")
+except:
+    print("Podana wartosc to nie liczba!")
