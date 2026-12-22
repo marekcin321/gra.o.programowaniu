@@ -255,7 +255,7 @@ try:
     elif pun >= 75 and pun < 90:
         print("Ocena: 4")
     elif pun >= 50 and pun < 75:
-        print("Ocena: 4")
+        print("Ocena: 3")
     else:
         print("Ocena: 2")
 except:
