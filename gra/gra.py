@@ -283,3 +283,13 @@ for i in ocen:
 print(dobre)
 print(dostateczne)
 print(złe)
+zycie = 100
+for i in range(5):
+    obr = random.randint(10,31)
+    zycie -= obr
+    print(f"Tura:{i+1} zabrano {obr} życia zostało {zycie} życia")
+    if zycie > 0:
+        print("przetrwałeś")
+    else:
+        print("Game Over!")
+        break
